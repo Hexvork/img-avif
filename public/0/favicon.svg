@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024" role="img" aria-labelledby="title">
+  <title id="title">Hexvork</title>
+  <g>
+    <rect width="512" height="512" rx="102.4" fill="#d9f2dd"/>
+    <g transform="translate(55.04 47) scale(.785)" stroke="#271f1c" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+      <g id="shirt">
+        <path fill="#416fcc" d="M93 488C93 423 153 357 224 357H288C359 357 419 423 419 488Q419 500 406 500H106Q93 500 93 488Z"/>
+        <path fill="#fff" d="M207 366C175 387 144 433 144 500H368C368 433 337 387 305 366Z"/>
+        <path fill="#416fcc" d="M191 365Q256 348 321 365C308 419 204 419 191 365Z"/>
+        <path fill="#ffead4" d="M223 325V354L213 361C229 388 283 388 299 361L289 354V325Z"/>
+      </g>
+      <g id="head">
+        <path fill="#ffead4" d="M133 225C116 218 99 228 99 250C99 274 119 290 140 282C155 328 207 349 256 349C305 349 357 328 372 282C393 290 413 274 413 250C413 228 396 218 379 225L380 203C380 130 334 83 256 83C178 83 132 130 132 203Z"/>
+        <path id="hair" fill="#49322a" d="M135 226Q125 219 112 225C103 200 105 166 118 138L99 146C118 92 177 50 242 52L221 35C267 31 306 48 325 74Q342 53 368 60L351 81C390 100 417 156 401 225Q389 220 377 228Q373 204 365 184Q335 168 318 134Q295 161 250 169L265 143Q228 170 189 174L208 149C163 168 144 190 135 226Z"/>
+        <g id="expression">
+          <g fill="#271f1c" stroke="none">
+            <circle cx="201" cy="237" r="15"/>
+            <circle cx="311" cy="237" r="15"/>
+          </g>
+          <path fill="none" stroke-width="13" d="M227 284Q256 301 285 284"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

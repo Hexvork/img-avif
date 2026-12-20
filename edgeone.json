@@ -1,10 +1,10 @@
 {
   "redirects": [
-    {"source":"/0/favicon.webp","destination":"https://www.hexvork.com/favicon.svg","statusCode":301},
-    {"source":"/0/favicon.avif","destination":"https://www.hexvork.com/favicon.svg","statusCode":301},
-    {"source":"/0/favicon-480w.webp","destination":"https://www.hexvork.com/favicon.svg","statusCode":301},
-    {"source":"/0/favicon-960w.webp","destination":"https://www.hexvork.com/favicon.svg","statusCode":301},
-    {"source":"/0/favicon-480w.avif","destination":"https://www.hexvork.com/favicon.svg","statusCode":301},
-    {"source":"/0/favicon-960w.avif","destination":"https://www.hexvork.com/favicon.svg","statusCode":301}
+    {"source":"/0/favicon.webp","destination":"/0/favicon.svg","statusCode":301},
+    {"source":"/0/favicon.avif","destination":"/0/favicon.svg","statusCode":301},
+    {"source":"/0/favicon-480w.webp","destination":"/0/favicon.svg","statusCode":301},
+    {"source":"/0/favicon-960w.webp","destination":"/0/favicon.svg","statusCode":301},
+    {"source":"/0/favicon-480w.avif","destination":"/0/favicon.svg","statusCode":301},
+    {"source":"/0/favicon-960w.avif","destination":"/0/favicon.svg","statusCode":301}
   ]
 }
